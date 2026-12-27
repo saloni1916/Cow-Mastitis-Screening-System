@@ -1,0 +1,78 @@
+{
+  "internal": {
+    "silhouette": 0.3089299893012768,
+    "davies_bouldin": 1.3431983623403625,
+    "calinski_harabasz": 2072.2229762924776,
+    "kmeans_gmm_agreement": 0.8625,
+    "pca_var_explained": [
+      0.8587231865805124,
+      0.05146211738639434
+    ],
+    "silhouette_k2_for_comparison": 0.7440433002439957
+  },
+  "milk_yield_kruskal": {
+    "H": 395.6390114013927,
+    "p": 1.2248425397945053e-86,
+    "means": [
+      20.0625,
+      20.209536784741143,
+      9.353846153846154
+    ]
+  },
+  "vs_ruleA_SCC>200": {
+    "cluster=Mastitis": {
+      "tn": 571,
+      "fp": 0,
+      "fn": 60,
+      "tp": 169,
+      "accuracy": 0.925,
+      "sensitivity": 0.7379912663755459,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "kappa": 0.8008282226408519
+    },
+    "cluster>=Borderline": {
+      "tn": 262,
+      "fp": 309,
+      "fn": 2,
+      "tp": 227,
+      "accuracy": 0.61125,
+      "sensitivity": 0.9912663755458515,
+      "specificity": 0.45884413309982486,
+      "precision": 0.42350746268656714,
+      "kappa": 0.3211682018596935
+    }
+  },
+  "vs_ruleB_SCC>200_plus_support": {
+    "cluster=Mastitis": {
+      "tn": 628,
+      "fp": 0,
+      "fn": 3,
+      "tp": 169,
+      "accuracy": 0.99625,
+      "sensitivity": 0.9825581395348837,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "kappa": 0.9888197368911416
+    },
+    "cluster>=Borderline": {
+      "tn": 264,
+      "fp": 364,
+      "fn": 0,
+      "tp": 172,
+      "accuracy": 0.545,
+      "sensitivity": 1.0,
+      "specificity": 0.42038216560509556,
+      "precision": 0.3208955223880597,
+      "kappa": 0.2377282626905679
+    }
+  },
+  "bootstrap_ARI_mean": 0.6556266737203515,
+  "bootstrap_ARI_ci95": [
+    0.3294375216100106,
+    0.9662747093006058
+  ],
+  "cv5_label_agreement_mean": 0.9037499999999999,
+  "cv5_label_agreement_sd": 0.06966437396546385,
+  "cv5_ARI_mean": 0.738777907675977
+}
